@@ -346,7 +346,7 @@ This needs more than one person, for writing, reviewing and testing on real play
 | Mixxx reviewers | Wanted | Ideally someone familiar with the library and export code |
 | Format reviewers | Wanted | PDB/ANLZ experience; overlaps with the libdjinterop and rekordcrate work |
 | Hardware testers | XDJ-RX2 (firmware 1.43), via Sortero's tester | More wanted, see below |
-| Hardware testers | @markst: 2x XDJ-1000MK2 (Device Library; latest firmware, kept current) | Can test PDB/ANLZ exports |
+| Hardware testers | @markst: 2x XDJ-1000MK2 (firmware 1.45), Device Library | Can test PDB/ANLZ exports; will keep firmware current |
 
 Hardware coverage wanted, in rough priority order: CDJ-2000NXS2, CDJ-3000 and XDJ-XZ (Device Library);
 CDJ-3000X and XDJ-AZ (OneLibrary); any other player people have to hand. If you can test, please say
